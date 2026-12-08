@@ -2,6 +2,8 @@
 
 **Frontend developer · HTML, CSS, JavaScript, React**
 
+[Live portfolio / Portfolio en ligne](https://khumoyun18.github.io/portfolio/)
+
 ## English
 
 I build web interfaces and am learning backend development. Two projects you can try:
