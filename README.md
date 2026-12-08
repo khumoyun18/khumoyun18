@@ -1,29 +1,21 @@
-# Xumoyun Sharipjanov
+﻿# Xumoyun Sharipjanov
 
-[English](#english) · [Français](#français)
+**Frontend developer · HTML, CSS, JavaScript, React**
 
 ## English
 
-I’m a frontend developer from Uzbekistan. I build web interfaces with HTML, CSS, JavaScript and React. I’m learning backend development so I can build the server side of my projects too.
+I build web interfaces and am learning backend development. Two projects you can try:
 
-### Selected projects
-
-- **NBU currency exchange** — I recreated NBU’s currency exchange page in HTML, CSS and JavaScript. The page pairs an exchange-rate table with a converter for switching between Uzbek soʻm and foreign currencies. [Live demo](https://my-nbu.vercel.app/) · [Source code](https://github.com/khumoyun18/project1)
-- **Flora di Milano** — I built a flower shop storefront in React. Visitors can browse bouquets by category, add them to a cart and choose a display language and currency. [Live demo](https://floradimilano.vercel.app/) · [Source code](https://github.com/khumoyun18/FloraDiMilano)
-
-### Why France?
-
-After performing with my troupe at a francophone theatre festival in Tashkent and studying French in Nice, I want to use French in a computer science classroom. I plan to apply to *Licence Informatique* and *BUT Informatique* programs in France.
+| Project | What I built | Links |
+| --- | --- | --- |
+| NBU currency exchange | An NBU interface clone with an eight-currency rate table and a converter for Uzbek soʻm. Built with HTML, CSS and JavaScript. | [Demo](https://my-nbu.vercel.app/) · [Code](https://github.com/khumoyun18/project1) |
+| Flora di Milano | A React flower shop with a bouquet catalogue, shopping cart, three interface languages and three display currencies. | [Demo](https://floradimilano.vercel.app/) · [Code](https://github.com/khumoyun18/FloraDiMilano) |
 
 ## Français
 
-Je suis développeur front-end en Ouzbékistan. Je crée des interfaces web avec HTML, CSS, JavaScript et React. J’apprends aussi le développement back-end pour pouvoir réaliser la partie serveur de mes projets.
+Je développe des interfaces web et j’apprends le développement back-end. Voici deux de mes réalisations :
 
-### Quelques projets
-
-- **NBU — taux de change** — J’ai reproduit la page de change de NBU en HTML, CSS et JavaScript. Elle réunit un tableau des cours et un convertisseur entre le soum ouzbek et plusieurs devises. [Voir la démo](https://my-nbu.vercel.app/) · [Code source](https://github.com/khumoyun18/project1)
-- **Flora di Milano** — J’ai créé une boutique de fleurs en React. On peut parcourir les bouquets par catégorie, les ajouter au panier et choisir la langue et la devise d’affichage. [Voir la démo](https://floradimilano.vercel.app/) · [Code source](https://github.com/khumoyun18/FloraDiMilano)
-
-### Pourquoi la France ?
-
-Après avoir joué avec ma troupe dans un festival de théâtre francophone à Tachkent et suivi des cours de français à Nice, j’aimerais étudier l’informatique en français. Je souhaite candidater en *licence informatique* et en *BUT informatique* en France.
+| Projet | Réalisation | Liens |
+| --- | --- | --- |
+| NBU — taux de change | Une reproduction de l’interface de NBU en HTML, CSS et JavaScript, avec les cours de huit devises et un convertisseur pour le soum ouzbek. | [Démo](https://my-nbu.vercel.app/) · [Code](https://github.com/khumoyun18/project1) |
+| Flora di Milano | Une boutique de fleurs en React avec un catalogue de bouquets et un panier. L’interface propose trois langues et trois devises. | [Démo](https://floradimilano.vercel.app/) · [Code](https://github.com/khumoyun18/FloraDiMilano) |
