@@ -10,7 +10,7 @@ I build web interfaces and am learning backend development. Here are some of my 
 
 | Project | What I built | Links |
 | --- | --- | --- |
-| Pagewise | A study planner for TCF, DELF, IELTS and SAT with section scores and daily practice schedules. Built with React, Node.js and SQLite. | [Démo](https://pagewise-jade.vercel.app/) · [Code](https://github.com/khumoyun18/Pagewise) |
+| Pagewise | A study planner for TCF, DELF, IELTS and SAT with section scores and daily practice schedules. Built with React, Node.js and SQLite. | [Demo](https://pagewise-jade.vercel.app/) · [Code](https://github.com/khumoyun18/Pagewise) |
 | Flora di Milano | A React flower shop with a bouquet catalogue, shopping cart, three interface languages and three display currencies. | [Demo](https://floradimilano.vercel.app/) · [Code](https://github.com/khumoyun18/FloraDiMilano) |
 
 ## Français
