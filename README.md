@@ -2,7 +2,7 @@
 
 **Frontend developer · HTML · CSS · JavaScript · React**
 
-[Live portfolio / Portfolio en ligne](https://khumoyun18.github.io/portfolio/)
+[Live portfolio / Portfolio en ligne](https://khumoyun18.github.io/portfolio/) · [Vercel deployment](https://xumoyun-portfolio.vercel.app/)
 
 ## About me
 
