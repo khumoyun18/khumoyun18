@@ -12,7 +12,7 @@ I build responsive web interfaces with a focus on clear user experiences. I am c
 
 - **Frontend:** HTML, CSS, JavaScript, React
 - **Tools:** Git, GitHub, Vercel, responsive design
-- **Currently learning:** Node.js, REST APIs, databases and full-stack development
+- **Currently learning:** Node.js, Express.js, Nest.js, REST APIs, databases and full-stack development
 
 ## Selected projects
 
